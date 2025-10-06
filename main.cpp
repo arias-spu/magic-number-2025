@@ -12,14 +12,21 @@ int main() {
 	int magic = 0;
 	magic = (rand() % 10) + 1; // methods <> functions
 	int guess;
-	cout << "What is your guess: ";
-	cin >> guess;
-	if (magic == guess) {
-		cout << "You are a winner!" << endl;
-	}else {
-		cout << "Loser!" << endl;
-	}
 	cout << "The magic number: " << magic << endl;
+	bool won = false;
+	for (int i=0; i<3; i++) {
+		cout << "Guess #" << (i + 1) << " What is your guess: ";
+		cin >> guess;
+		if (magic == guess) {
+			cout << "You are a winner!" << endl;
+			won = true;
+			break;
+		}else {
+
+		}
+	}
+	if (!won)
+		cout << "Loser!" << endl;
 	return 0;
 }
 
